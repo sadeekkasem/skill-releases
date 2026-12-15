@@ -1,6 +1,6 @@
-version=1.4.0
+version=1.5.0
 date=2026-12-15
-sha256=83b6010c05c9bd8b3e0620f173c84e9da0b94597a41f8bdeb9c0d9b991a30c95
+sha256=f92778416b9e27ef4de0035a28e905e8950b147c2553f01a42ceaa90febc8324
 url=https://github.com/sadeekkasem/skill-releases/raw/main/Skill.exe
-notes=قوائم منسدلة وقيود إدخال\n43 دالة إضافية\nقراءة فواتير الشراء (Finvoice وPDF والصور بالذكاء الاصطناعي)\nالشيت الذكي: تصفية وصف مجاميع، تنبيهات، اقتراحات، تحليل سريع
-sig=gf7LEOihob-S2aEeMpV0GbSNTB4Zpq-hyjAX9BIfH7LE0BUizyKgwh3VJqUGuI7ufsUeSAM7UVcgAp4dmz9cMq-YuYz6lr8k7P3ZldXIyCcJNFwol1VwLAYfgeCILdtMO6ViLswdY9xnJisyTUDEg7CCbM7OFFs28Ak1cMHz42CQOr866Y7IUiAtDYJjtmmOZ4x4NtxPtW3Yz7o2pHPE_DYzPcFNRmBoJ7R521kysZ5uGLCloFd_XLPZWBDfXKAA8YlzEGz35NAXtFjWDHNHD27Cirv1C5cmt-76em_qcPhwdLewgc5MN_VZJ1L9UP2IhHbWoTN4fN0-dTC-x0Lmaw
+notes=اختصارات جديدة: F4 للمراجع المطلقة، Ctrl+; للتاريخ، Ctrl+End، F1 للمساعدة، F11 للرسم\nفتح ملفات CSV وxlsx من «فتح باستخدام» في ويندوز\nدليل استخدام داخل البرنامج وملف مثال جاهز\nجولة ترحيبية عند أول تشغيل\nتقرير أخطاء تلقائي يحفظ عملك\nمعالج تثبيت احترافي SkillSetup.exe
+sig=IAWWtshSa24USKTeO62yS0Zz2PPFySArUWec_0XrJC6ccZTgVXEjofbP3mGcoCHY8Fnot-wbar6OOTvoGXYlWUbJneleEEBAiSLrpqKthxfMcLUg5dfcXlTJl88G9hsdSxhZ8M2pRaAa9UJj9zp-s16uM0Y3rLKf7EoQgTY_Ydx4nEu6TcFbfSWNHRx19DlC38R1XqDmwEUU1PnjujvlsudUp0dCmn_DTdgy0D--7nUmTEdunDykQB4Vl7d9KTJrEiss30E_KzYGIPqUhp-9vvszeA5cATLutRBsJTnRZdGLZxpcGc2pYWLgjs6OloOhHmLnAoItI8gZ-3G0mBYAYQ
