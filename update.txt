@@ -1,6 +1,6 @@
-version=1.6.0
+version=1.7.0
 date=2026-12-18
-sha256=82bc7faa415d1c7519e1a6b6262a6d4939ad5faa6dcf871a5dde25541316e3f1
+sha256=a4470d6a0475a2da40fa900f925add81ddcf29e57b2bdd8138e29996e166424d
 url=https://github.com/sadeekkasem/skill-releases/raw/main/Skill.exe
-notes=توقّع الأشهر القادمة من بياناتك مع رسم بياني ونطاق 90% (بيانات ← تحليل مالي)\nالفعلي مقابل الموازنة: الفرق ونسبته وتقييم وتعليق مكتوب لكل بند\nفحص النموذج: معادلة مختلفة عن جيرانها، رقم مكتوب فوق معادلة، أرقام ثابتة داخل المعادلات، مراجع لخلايا فارغة\nحالة إقفال الشهر: ما بقي قبل الإقفال مع روابط (محاسبة ← تدقيق ومراجعة)\nدالة جديدة STEYX
-sig=Ts77b53GLhDc-lOfVf6tpw1uktliLO8XMiM8FybP3rwlYMaxFQ77SreU6I1m3JTBzv6CPN0EMjFwIchRY9Mg4VEzc8LMxQ04YdKUlxeZy5h-I1gZM0o2Y12Gm80N7n9adTFCk6lMKUIKTm4XsUAhucqJs9rzjxYcbce1LjPET5aQSbiZLX9dJgiMv3rP3nu2BHNotBaC2aQgG6gNOt33C7dZou7zUCpqwFmE-wzvucCKWcSpmsbtFnnGPEoxS7zsRVV0skGcuakkxZGYV2kzwfnys0PNlQRK8CSQb6nhF3Y-xDa2pFi-bF7LDXtTFc-bDQMrxiwNXe1X4CaFf6TKmA
+notes=فاتورة إلكترونية Finvoice 3.0 (محاسبة ← فاتورة ← Finvoice): ملف XML للفواتير بين الشركات باليورو\nيُفحص كل ملف على مخطط Finvoice 3.0 الرسمي قبل الحفظ\nفحص Y-tunnus وIBAN وBIC والرقم المرجعي وعنوان الفاتورة الإلكترونية والمشغّل
+sig=SQ3O4sVb35nwVm8yXUF30aG3R67-x-4YgE-VITyIcLw9PvDlV886wkLU9t8N9CcFnmNMgLHPkzvkpVTem6vZc9HN9IGouYIahKUfG-z7p4a_D4wXnq0-e_6AiYs-Vkg5o31OCHbjckNsFfOFpnjHZF9OB8lm9mBwV2peOlUMHnLPt56Vo0VBdfQaL1nAPqIRfDd89dfJsaIuAG-4tfM23AVB4EyrPNXcDQX2VB2DKSoAbRM66k0JX4gVS0P9dK5Q5_YBrVmnEYPihPRaLl8SKWt1DIXAvkQJwh6vrzbgWS_tDeLzvMyy2dokYstMwy_RlO-oZoxW_csj0ojgZ70qpg
