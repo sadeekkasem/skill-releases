@@ -1,6 +1,6 @@
-version=1.9.4
+version=1.9.5
 date=2026-12-21
-sha256=59e4071d62f1b65d36d56bdfb11bc1a38728181ec2ce58ee6a06c257903f0535
+sha256=54396af5a4070fb78ab65fb1757e4fd4764553413119aaefae681b40c317b59d
 url=https://github.com/sadeekkasem/skill-releases/raw/main/Skill.exe
-notes=الجمع الذكي S بترتيب أوضح: ‎=S(الجدول;الطريقة;الأعمدة;الفترة)‎ مثل ‎=S(A1:G25;3;B;D;E;"Q2")‎ — الترتيب القديم يبقى يعمل\nالقائمة المنسدلة تقترح ما يناسب كل خطوة: الطرق، ثم أحرف الأعمدة مع أسمائها، ثم Q1–Q4\nنافذة «Σ جمع ذكي» تكتب المعادلة بالترتيب الجديد
-sig=O4-cNOhNMAz4tJzJzwK3cx25yhusBBVnpeX-9JeSEzXI7b55ZGPYVAfq4TK_JOskmSusDCoCV6b6XmfUDF_plu7I_E3uVlks60M1UnXd2UY5G2-10rs_3CuHaZIt-yOtdkufbtXxAWdsuWglh0DRgw3MdG9dGfy6vdZSbBOgHmgO6Xs7L7F68X8r-dfUlXVoHmfHi0HC0mCWmwTG3f5SKBsE7Uu0CMr805TsctVhNK9KNaiy4f2cKwxQHfR3dpJGs6n1dnd1wqBgCwqKf8cNeFZ9QpMnd9GAdHu5SCG71FAhDr3GqGNRnOwVwmkeiHTgrTl0FomxqULgo7HsnmrDow
+notes=الجمع الذكي S بترتيب نهائي: ‎=S(الجدول;رقم الدالة;الفترة أو 0;الأعمدة)‎ مثل ‎=S(A2:G25;3;"Q1";B;D;E)‎ — المعادلات القديمة تبقى تعمل\nالقائمة تقترح كل خطوة: 1/2/3، ثم الفترات، ثم الأعمدة بأسمائها مثل B.اسم الصنف\nالشرح فوق المعادلة صار سطراً واحداً
+sig=L2yIa35fVakPkZICfSLXEewzpjTeJzk9vKflcJeMO8l_x8hqSqKx6aisOOq5XQ1kBh8J1Fj-Tza7phXftwCNCrNCzudn6qpWGW0DVxorxYL6iOODLrs3uV6-5IUhBPv6PIfONXkOTGWNR1nv0_8DlsmMmg1G33iZZD13esvswiXb4jQta7zz1tYhNWsh5CqNarwLE9lFZPFdu8H7wTH9wS947BkbM_nfzueaEQJExf_wFSLhqJDMbnxQnJn8WxDwjAqQ6Odb-p6D0ZPXfgVfxEaDNooJ-AT9IcPqutTQM3G9V2q9iEaykahEJPpXMg5ma_PqJu02aIN_sBNj-CYBVw
