@@ -1,6 +1,6 @@
-version=1.9.5
+version=1.9.6
 date=2026-12-21
-sha256=54396af5a4070fb78ab65fb1757e4fd4764553413119aaefae681b40c317b59d
+sha256=40061deec9296cf2ddc556c62a0e6f726952b11a7a8122991202228e0d81f9b0
 url=https://github.com/sadeekkasem/skill-releases/raw/main/Skill.exe
-notes=الجمع الذكي S بترتيب نهائي: ‎=S(الجدول;رقم الدالة;الفترة أو 0;الأعمدة)‎ مثل ‎=S(A2:G25;3;"Q1";B;D;E)‎ — المعادلات القديمة تبقى تعمل\nالقائمة تقترح كل خطوة: 1/2/3، ثم الفترات، ثم الأعمدة بأسمائها مثل B.اسم الصنف\nالشرح فوق المعادلة صار سطراً واحداً
-sig=L2yIa35fVakPkZICfSLXEewzpjTeJzk9vKflcJeMO8l_x8hqSqKx6aisOOq5XQ1kBh8J1Fj-Tza7phXftwCNCrNCzudn6qpWGW0DVxorxYL6iOODLrs3uV6-5IUhBPv6PIfONXkOTGWNR1nv0_8DlsmMmg1G33iZZD13esvswiXb4jQta7zz1tYhNWsh5CqNarwLE9lFZPFdu8H7wTH9wS947BkbM_nfzueaEQJExf_wFSLhqJDMbnxQnJn8WxDwjAqQ6Odb-p6D0ZPXfgVfxEaDNooJ-AT9IcPqutTQM3G9V2q9iEaykahEJPpXMg5ma_PqJu02aIN_sBNj-CYBVw
+notes=تحديد الجدول بالفأرة يعمل الآن أثناء كتابة المعادلة في شريط fx (كان يعمل فقط داخل الخلية)\nCtrl+T: تحويل البيانات إلى جدول ذكي بفلاتر وألوان
+sig=IXmkGhYXak3DPA1jhqJ4_gyMbcUClOeGk0CBVztgcyQPnCrTQD-OnneYIk4i81zOwB_ureptw0W5mIG0MzrDrChNjiDho1gwrFj3sEREgklWYtTl1Ts9-wD3Jn068ry_12V3L2OCRixG5oIXLG8OT2xDD7ooIQW3cl7NYIwwnSzdpZ6NZ3xwwNl2VU1r2FBkzkcDt1raLMitzzC-97XVygylQ46aViBp9ZPswA96vPzZ8MkGmUrhVbIng3qp7bgmV4c-gPVRo-fejW7Z5AyoHN6WOJzLvpagfm99lqmzrMqVZlETocT7cGge-gQZECQ9PhMLhScuiNfGUASQtDO5zA
