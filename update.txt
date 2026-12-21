@@ -1,6 +1,6 @@
-version=1.9.1
+version=1.9.2
 date=2026-12-21
-sha256=5adf234584975d039508927af6052bc8473027968fe94082ebf0de3653e7fcb2
+sha256=e4f017f3633d090a9eff857d569b7bfd6c4c3cc577dae62195f2e8aeab9c98d7
 url=https://github.com/sadeekkasem/skill-releases/raw/main/Skill.exe
-notes=الجمع الذكي S أذكى: عمود النصوص (الصنف، المورد) يجمّع، وعمود الأرقام (الكمية، الإجمالي) يُجمع\n=S(A1:G19;b;d;e;3) يعطي الكمية والإجمالي لكل صنف\n=S(A1:G19;b;g;d;3) يعطي الكمية لكل صنف ومورد
-sig=EJQTUN63m8nGyo1V62_E-B4A59H9Exswqc9VghnWSf48K3bpkCSb9Ay_HXSlVPkpO8X3gnBN44GWyae7WER4Gi6WRIv48KuHT2FUyZVUkdeHoNYH2QwrbSjrE5QUDD1r9Y9qSaUWBPWrlo7wi7fhynqKDoMJN7c9-6RQx9nYAtNo1dIxRaI5LMipMdU9QgQDvRvtn7YWbH2byi9PdWX6mw_gUsLi_J8HYi_43cLR_0RoQm_chO5KHgU0ezPf20juhJziKp3vQuyKIQEbLDNWDCfiTcfLZjB30IA1gBvn-l8yGcTl3Js8z0gEUoZGJdZn8OGnKagaGWWuW1DYuZz9UA
+notes=Σ جمع ذكي: نافذة تختار فيها الأعمدة بأسمائها ويكتب Skill المعادلة (الصيغ، أو الزر الأيمن، أو قائمة Σ جمع)\nرقم الطريقة في S صار اختيارياً: =S(A1:G19;b)\nالفترة في الآخر: "Q1" إلى "Q4"، شهري، ربعي، سنوي\nسطر المجموع الكلي تلقائياً، والعناوين عريضة، والأرقام بتنسيق الجدول الأصلي
+sig=K42dGxMTnxvCw0Gia0uTQGIJF_LVIdsckU153Bad3l6Sjc_hyp4VfKxavZ8wuluhsTXCxANkJ0KBAKax7qcN43CUoGeeDs7_FUuoWqD-kkb1mwzKOAA4sKAhbvcKFM9In_veaPilLtZN0PiFfZ-Cic5g13EwCgIDNji8utFEUBuUdrCOsxvMA-T_w7-7th5wdIVgmCUfymYZ3yh0DWNYbvOiDLt8os1ah1jHwstFan2pDAyHb_Ue3yV-cdEuNpmNERzRyEEwvXgPmY35iyY4MJ-gePQyVuCGd3Opfy9aEukLNtsohkB7VaEPV0TptlYH4czvGmI0CEBmmnBVhl_saQ
