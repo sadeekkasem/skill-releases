@@ -1,6 +1,6 @@
-version=1.9.2
+version=1.9.3
 date=2026-12-21
-sha256=e4f017f3633d090a9eff857d569b7bfd6c4c3cc577dae62195f2e8aeab9c98d7
+sha256=15999691850faf7fbea9ab54d36cec744dd96ffd07494a23fa6fdae8b7fed94d
 url=https://github.com/sadeekkasem/skill-releases/raw/main/Skill.exe
-notes=Σ جمع ذكي: نافذة تختار فيها الأعمدة بأسمائها ويكتب Skill المعادلة (الصيغ، أو الزر الأيمن، أو قائمة Σ جمع)\nرقم الطريقة في S صار اختيارياً: =S(A1:G19;b)\nالفترة في الآخر: "Q1" إلى "Q4"، شهري، ربعي، سنوي\nسطر المجموع الكلي تلقائياً، والعناوين عريضة، والأرقام بتنسيق الجدول الأصلي
-sig=K42dGxMTnxvCw0Gia0uTQGIJF_LVIdsckU153Bad3l6Sjc_hyp4VfKxavZ8wuluhsTXCxANkJ0KBAKax7qcN43CUoGeeDs7_FUuoWqD-kkb1mwzKOAA4sKAhbvcKFM9In_veaPilLtZN0PiFfZ-Cic5g13EwCgIDNji8utFEUBuUdrCOsxvMA-T_w7-7th5wdIVgmCUfymYZ3yh0DWNYbvOiDLt8os1ah1jHwstFan2pDAyHb_Ue3yV-cdEuNpmNERzRyEEwvXgPmY35iyY4MJ-gePQyVuCGd3Opfy9aEukLNtsohkB7VaEPV0TptlYH4czvGmI0CEBmmnBVhl_saQ
+notes=إصلاح مهم: الأسماء المعرّفة (مثل =Rate*100) كانت تعطي #NAME? في 1.9.2 — عادت تعمل\nإصلاح: الجمع الذكي S يتعرّف على التواريخ القادمة من ملفات xlsx (أرقام بتنسيق تاريخ) والتواريخ المكتوبة نصاً مثل 01/01/26\nقائمة S أقصر: 1 SUM، 2 SUMIF، 3 SUMIFS، 0، Q1 إلى Q4، شهري، ربعي، سنوي
+sig=frmA5ZbSq63sh24MKjAZRUyh39FupF4UEFCC2245tcpApihfMvaCgoGgxnAQVb8ymRzs6fP8qXA9w4VYyCOeMNaOk9mT70fgfYbO5U1UB2zxPmh7P8DYY1jOKwvaULa-JR28opczQ1CdSHtOBI9VQIm5jAbS4h9cJ-4QB8b4LbIwT8Ehc9sF8uGcNgEVmmulDaFDPithHqXoIqtiJEqqPPfZzW4kdY4xFWLWzz3EqCx0YbjZ-sNS_ZbdR3XkPvXBH99Tks0hmMmuYONq-NFc8wblKDDUQdrwG8ycgPC0tuKOLMH2A_pjaTyA0Tbuf-5gxlfHsG4RcRlQhzVF5QyfYA
