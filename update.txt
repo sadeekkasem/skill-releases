@@ -1,6 +1,6 @@
-version=1.9.0
+version=1.9.1
 date=2026-12-21
-sha256=a7812688d37d5e879fa54bc3cab3efda6bf0cfaefe0e88977e7315271d805492
+sha256=5adf234584975d039508927af6052bc8473027968fe94082ebf0de3653e7fcb2
 url=https://github.com/sadeekkasem/skill-releases/raw/main/Skill.exe
-notes=الجمع الذكي S: =S(A2:G19;1) يجمع عمود الإجمالي، =S(A2:G19;B;2) حسب الصنف، =S(A2:G19;B;G;3) حسب الصنف والمورد\nبعد ; تظهر قائمة الطرق 1 و2 و3\nيجد Skill عمود «الإجمالي» من العناوين تلقائياً
-sig=e18pZmoVr5_CGEvY9Lpewt4JyoatTFhwJun9KM8-uB-aVSMjE8Dgbw5G5xKg8oOuF_1GjR6mHI8NX9M1cmup9GmNhxpqNlGG92S_YJtm0pnA9ymAl25HWTLlglJ01Cfk-UKCfMku_D3V-DZg1WabReC4WTyHKN1W7YfiTYH2gWusK6oXpwyMjGjb7vPBvhrzAiIqiDFQGERzOJNlVYe8xM_sLHqk14EujK97KgtVJX7dzYhzmuLhyyYlde09OKLtbAkYPga1JXYFzkJSnxJBiO2m5bY7cvsWcbTtSvlxfGban1ZPYTRRliLi_2eabFrsu86XujhE3Y66TZAXwVktKg
+notes=الجمع الذكي S أذكى: عمود النصوص (الصنف، المورد) يجمّع، وعمود الأرقام (الكمية، الإجمالي) يُجمع\n=S(A1:G19;b;d;e;3) يعطي الكمية والإجمالي لكل صنف\n=S(A1:G19;b;g;d;3) يعطي الكمية لكل صنف ومورد
+sig=EJQTUN63m8nGyo1V62_E-B4A59H9Exswqc9VghnWSf48K3bpkCSb9Ay_HXSlVPkpO8X3gnBN44GWyae7WER4Gi6WRIv48KuHT2FUyZVUkdeHoNYH2QwrbSjrE5QUDD1r9Y9qSaUWBPWrlo7wi7fhynqKDoMJN7c9-6RQx9nYAtNo1dIxRaI5LMipMdU9QgQDvRvtn7YWbH2byi9PdWX6mw_gUsLi_J8HYi_43cLR_0RoQm_chO5KHgU0ezPf20juhJziKp3vQuyKIQEbLDNWDCfiTcfLZjB30IA1gBvn-l8yGcTl3Js8z0gEUoZGJdZn8OGnKagaGWWuW1DYuZz9UA
