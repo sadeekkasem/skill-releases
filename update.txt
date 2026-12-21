@@ -1,6 +1,6 @@
-version=1.9.3
+version=1.9.4
 date=2026-12-21
-sha256=15999691850faf7fbea9ab54d36cec744dd96ffd07494a23fa6fdae8b7fed94d
+sha256=59e4071d62f1b65d36d56bdfb11bc1a38728181ec2ce58ee6a06c257903f0535
 url=https://github.com/sadeekkasem/skill-releases/raw/main/Skill.exe
-notes=إصلاح مهم: الأسماء المعرّفة (مثل =Rate*100) كانت تعطي #NAME? في 1.9.2 — عادت تعمل\nإصلاح: الجمع الذكي S يتعرّف على التواريخ القادمة من ملفات xlsx (أرقام بتنسيق تاريخ) والتواريخ المكتوبة نصاً مثل 01/01/26\nقائمة S أقصر: 1 SUM، 2 SUMIF، 3 SUMIFS، 0، Q1 إلى Q4، شهري، ربعي، سنوي
-sig=frmA5ZbSq63sh24MKjAZRUyh39FupF4UEFCC2245tcpApihfMvaCgoGgxnAQVb8ymRzs6fP8qXA9w4VYyCOeMNaOk9mT70fgfYbO5U1UB2zxPmh7P8DYY1jOKwvaULa-JR28opczQ1CdSHtOBI9VQIm5jAbS4h9cJ-4QB8b4LbIwT8Ehc9sF8uGcNgEVmmulDaFDPithHqXoIqtiJEqqPPfZzW4kdY4xFWLWzz3EqCx0YbjZ-sNS_ZbdR3XkPvXBH99Tks0hmMmuYONq-NFc8wblKDDUQdrwG8ycgPC0tuKOLMH2A_pjaTyA0Tbuf-5gxlfHsG4RcRlQhzVF5QyfYA
+notes=الجمع الذكي S بترتيب أوضح: ‎=S(الجدول;الطريقة;الأعمدة;الفترة)‎ مثل ‎=S(A1:G25;3;B;D;E;"Q2")‎ — الترتيب القديم يبقى يعمل\nالقائمة المنسدلة تقترح ما يناسب كل خطوة: الطرق، ثم أحرف الأعمدة مع أسمائها، ثم Q1–Q4\nنافذة «Σ جمع ذكي» تكتب المعادلة بالترتيب الجديد
+sig=O4-cNOhNMAz4tJzJzwK3cx25yhusBBVnpeX-9JeSEzXI7b55ZGPYVAfq4TK_JOskmSusDCoCV6b6XmfUDF_plu7I_E3uVlks60M1UnXd2UY5G2-10rs_3CuHaZIt-yOtdkufbtXxAWdsuWglh0DRgw3MdG9dGfy6vdZSbBOgHmgO6Xs7L7F68X8r-dfUlXVoHmfHi0HC0mCWmwTG3f5SKBsE7Uu0CMr805TsctVhNK9KNaiy4f2cKwxQHfR3dpJGs6n1dnd1wqBgCwqKf8cNeFZ9QpMnd9GAdHu5SCG71FAhDr3GqGNRnOwVwmkeiHTgrTl0FomxqULgo7HsnmrDow
