@@ -1,6 +1,6 @@
-version=1.8.0
-date=2026-12-18
-sha256=7ac839315cf906212822d5bf36b5a9bdb494a842054f7a6afa5959ab36442096
+version=1.9.0
+date=2026-12-21
+sha256=a7812688d37d5e879fa54bc3cab3efda6bf0cfaefe0e88977e7315271d805492
 url=https://github.com/sadeekkasem/skill-releases/raw/main/Skill.exe
-notes=فاتورة Peppol BIS 3.0 (محاسبة ← فاتورة ← Peppol): فاتورة إلكترونية أوروبية بأي عملة ولغة، حتى العربية\nيُفحص كل ملف على مخطط UBL 2.1 الرسمي وقواعد Peppol الأساسية قبل الحفظ\nأرقام Peppol: OVT وGLN وغيرها مع رقم التحقق\nFinvoice 3.0 للفواتير الفنلندية (من 1.7.0)
-sig=EeVoIhAptX2eJx7AaRRnfCBOJd2aHHHEj9MobwhQ6-oSD5xmbR3XgZC5OBKy29UxzujTwFmoR04w0ih2Yp5ZTIesh2pP7-mslDPaz9WS_e_gZdeVSFrV-1yualOmgCZUUphmj7Ua9KbZvinlIMHLbp-wCbCA3BIcC2hAYzGpv8RvV4ytnu-ZjJMa4lwCiV-Ky3hGmkfSc1dDYnmJl6E1AZVNRqva6rLHeyOr3wILDDf5u_EmwV9ahnb4w978u3dcfAxAD77iBiEorFN-9McBCTA73ZVQ3FWh_NU60JHcVGGznY8Jx8VmufbjGuSZPcGTN3Jq-56JqG_d9drHMlzN2Q
+notes=الجمع الذكي S: =S(A2:G19;1) يجمع عمود الإجمالي، =S(A2:G19;B;2) حسب الصنف، =S(A2:G19;B;G;3) حسب الصنف والمورد\nبعد ; تظهر قائمة الطرق 1 و2 و3\nيجد Skill عمود «الإجمالي» من العناوين تلقائياً
+sig=e18pZmoVr5_CGEvY9Lpewt4JyoatTFhwJun9KM8-uB-aVSMjE8Dgbw5G5xKg8oOuF_1GjR6mHI8NX9M1cmup9GmNhxpqNlGG92S_YJtm0pnA9ymAl25HWTLlglJ01Cfk-UKCfMku_D3V-DZg1WabReC4WTyHKN1W7YfiTYH2gWusK6oXpwyMjGjb7vPBvhrzAiIqiDFQGERzOJNlVYe8xM_sLHqk14EujK97KgtVJX7dzYhzmuLhyyYlde09OKLtbAkYPga1JXYFzkJSnxJBiO2m5bY7cvsWcbTtSvlxfGban1ZPYTRRliLi_2eabFrsu86XujhE3Y66TZAXwVktKg
